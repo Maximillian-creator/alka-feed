@@ -219,12 +219,12 @@
     <handle>alka-bitter</handle>
     <option1>Original - 50ml</option1>
     <soort>artikel</soort>
-    <staffel2_prijs/>
-    <staffel2_korting_pct/>
-    <staffel3_prijs/>
-    <staffel3_korting_pct/>
-    <laagste_stuksprijs>11.96</laagste_stuksprijs>
-    <laagste_stuksprijs_vanaf>1</laagste_stuksprijs_vanaf>
+    <staffel2_prijs>11.36</staffel2_prijs>
+    <staffel2_korting_pct>5.0</staffel2_korting_pct>
+    <staffel3_prijs>10.77</staffel3_prijs>
+    <staffel3_korting_pct>9.9</staffel3_korting_pct>
+    <laagste_stuksprijs>10.77</laagste_stuksprijs>
+    <laagste_stuksprijs_vanaf>3</laagste_stuksprijs_vanaf>
     <pakket_normaal/>
     <pakket_besparing/>
     <pakket_inhoud/>
@@ -279,12 +279,12 @@
     <handle>alka-bitter</handle>
     <option1>0% alcohol - 50ml</option1>
     <soort>artikel</soort>
-    <staffel2_prijs/>
-    <staffel2_korting_pct/>
-    <staffel3_prijs/>
-    <staffel3_korting_pct/>
-    <laagste_stuksprijs>11.96</laagste_stuksprijs>
-    <laagste_stuksprijs_vanaf>1</laagste_stuksprijs_vanaf>
+    <staffel2_prijs>11.36</staffel2_prijs>
+    <staffel2_korting_pct>5.0</staffel2_korting_pct>
+    <staffel3_prijs>10.77</staffel3_prijs>
+    <staffel3_korting_pct>9.9</staffel3_korting_pct>
+    <laagste_stuksprijs>10.77</laagste_stuksprijs>
+    <laagste_stuksprijs_vanaf>3</laagste_stuksprijs_vanaf>
     <pakket_normaal/>
     <pakket_besparing/>
     <pakket_inhoud/>
@@ -339,12 +339,12 @@
     <handle>alka-bitter</handle>
     <option1>Original - 100ml</option1>
     <soort>artikel</soort>
-    <staffel2_prijs/>
-    <staffel2_korting_pct/>
-    <staffel3_prijs/>
-    <staffel3_korting_pct/>
-    <laagste_stuksprijs>19.96</laagste_stuksprijs>
-    <laagste_stuksprijs_vanaf>1</laagste_stuksprijs_vanaf>
+    <staffel2_prijs>18.96</staffel2_prijs>
+    <staffel2_korting_pct>5.0</staffel2_korting_pct>
+    <staffel3_prijs>17.97</staffel3_prijs>
+    <staffel3_korting_pct>10.0</staffel3_korting_pct>
+    <laagste_stuksprijs>17.97</laagste_stuksprijs>
+    <laagste_stuksprijs_vanaf>3</laagste_stuksprijs_vanaf>
     <pakket_normaal/>
     <pakket_besparing/>
     <pakket_inhoud/>
@@ -399,12 +399,12 @@
     <handle>alka-bitter</handle>
     <option1>0% alcohol - 100ml</option1>
     <soort>artikel</soort>
-    <staffel2_prijs/>
-    <staffel2_korting_pct/>
-    <staffel3_prijs/>
-    <staffel3_korting_pct/>
-    <laagste_stuksprijs>19.96</laagste_stuksprijs>
-    <laagste_stuksprijs_vanaf>1</laagste_stuksprijs_vanaf>
+    <staffel2_prijs>18.96</staffel2_prijs>
+    <staffel2_korting_pct>5.0</staffel2_korting_pct>
+    <staffel3_prijs>17.97</staffel3_prijs>
+    <staffel3_korting_pct>10.0</staffel3_korting_pct>
+    <laagste_stuksprijs>17.97</laagste_stuksprijs>
+    <laagste_stuksprijs_vanaf>3</laagste_stuksprijs_vanaf>
     <pakket_normaal/>
     <pakket_besparing/>
     <pakket_inhoud/>
